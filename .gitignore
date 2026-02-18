@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+
+# Linter/formatter cache
+.ruff_cache/
+
+# Virtual environments
+.venv
+
+# Log files
+game_state.jsonl
+game_events.jsonl
+
+# Claude Code
+CLAUDE.md
+
+# macOS
+.DS_Store
